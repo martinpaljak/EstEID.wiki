@@ -15,3 +15,18 @@ Highlights:
 - Video of POC https://mrtn.ee/vids/2019-01-22-nfcid.mp4
   - validated with real life digi-ID, video with test card for privacy reasons (CAN number)
 - All PKI doable over NFC after CAN authentication with PACE
+
+# WARNING-WARNING-WARNING
+Leaving the card on a powered NFC reader for overnight can have disastrous consequences. This is how the ATR of the card looks like on the contact interface:
+```
+[*] [   ] ACS ACR 38U-CCID 01 00
+          3B0FD8D8D8D8D8D8D8D8D8D8D8D8D8D8D8
+```
+
+versus a working card:
+```
+[*] [   ] ACS ACR 38U-CCID 01 00
+          3BDB960080B1FE451F830012233F536549440F9000F1
+```
+
+In other words - the **card is fried/bricked/useless**
