@@ -14,3 +14,4 @@ Highlights:
 ## W00t-POC
 - Video of POC https://mrtn.ee/vids/2019-01-22-nfcid.mp4
   - validated with real life digi-ID, video with test card for privacy reasons (CAN number)
+- All PKI doable over NFC after CAN authentication with PACE
