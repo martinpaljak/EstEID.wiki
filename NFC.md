@@ -1,4 +1,4 @@
-# 2018 ID-card and NFC
+# 2018 Estonian ID-card and NFC
 
 Highlights:
 - NO specs whatsoever in [TD-ID1-Chip-App v0.8](https://installer.id.ee/media/id2019/TD-ID1-Chip-App.pdf)
