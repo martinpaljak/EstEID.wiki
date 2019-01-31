@@ -1,4 +1,7 @@
 # 2018 Estonian ID-card and NFC
+<p align="center">
+[[/nfc_id_card_in_rfid_blocker.jpg|NFC ID-card in RFID blocking sleeve]]
+</p>
 
 Highlights:
 - NO specs whatsoever in [TD-ID1-Chip-App v0.8](https://installer.id.ee/media/id2019/TD-ID1-Chip-App.pdf), except a slight hint:
