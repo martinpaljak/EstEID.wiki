@@ -1,6 +1,6 @@
 # 2018 Estonian ID-card and NFC
 <p align="center">
-[[/nfc_id_card_in_rfid_blocker.jpg|NFC ID-card in RFID blocking sleeve]]
+[[/nfc_id_card_in_rfid_blocker_v2.jpg|NFC ID-card in RFID blocking sleeve]]
 </p>
 
 Highlights:
