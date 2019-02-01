@@ -34,4 +34,4 @@ versus a working card:
           3BDB960080B1FE451F830012233F536549440F9000F1
 ```
 
-In other words - the **card is fried/bricked/useless**
+In other words - the **card is fried/bricked/useless**. If leaving in the powered RF field is to blame, is unverified (would mean trying to brick another card).
