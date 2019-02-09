@@ -21,6 +21,10 @@ Highlights:
 - All PKI doable over NFC after CAN authentication with PACE
 - We need software for Android (and maybe desktops as well!)
 
+### CAN
+- 6 digit number on the lower front right corner. printed with [OCR-B font](https://en.wikipedia.org/wiki/OCR-B)
+- Not possible to change!
+
 # WARNING-WARNING-WARNING
 Leaving the card on a powered NFC reader for overnight can have disastrous consequences. This is how the ATR of the card looks like on the contact interface:
 ```
