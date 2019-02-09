@@ -11,9 +11,9 @@ Highlights:
     - actual curve used is P256
 
 ## Real life:
+- ISO 14443-A with random 4 byte UID
 - PACE with `id-PACE-ECDH-GM-AES-CBC-CMAC-256` with CAN (6 digit number printed on card)
   - TR 03110-3 defines it: https://www.bsi.bund.de/EN/Publications/TechnicalGuidelines/TR03110/BSITR03110.html
-- Random UID
 
 ## W00t-POC
 - Video of POC https://mrtn.ee/vids/2019-01-22-nfcid.mp4
