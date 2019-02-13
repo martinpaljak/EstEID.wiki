@@ -15,21 +15,22 @@ Highlights:
 - PACE with `id-PACE-ECDH-GM-AES-CBC-CMAC-256` with CAN (6 digit number printed on card)
   - TR 03110-3 defines it: https://www.bsi.bund.de/EN/Publications/TechnicalGuidelines/TR03110/BSITR03110.html
 
-## W00t-POC
-- Video of POC https://mrtn.ee/vids/2019-01-22-nfcid.mp4
-  - validated with real life digi-ID, video with test card for privacy reasons (CAN number)
-- All PKI doable over NFC after CAN authentication with PACE
-
-## Valedaator2
-[[/valedaator2.png|VALEDAATOR2]]
-- There will be software for Android (and maybe desktops as well!)
-- [VALEDAATOR](https://github.com/martinpaljak/Valedaator) WILL BE BACK
 
 ### CAN
 - 6 digit number on the lower front right corner. printed with [OCR-B font](https://en.wikipedia.org/wiki/OCR-B)
 - Not possible to change!
 
+## W00t-POC
+- Video of POC https://mrtn.ee/vids/2019-01-22-nfcid.mp4
+  - validated with real life digi-ID, video with test card for privacy reasons (CAN number)
+- All PKI doable over NFC after CAN authentication with PACE
+
+## [[/valedaator2.png|VALEDAATOR2]]
+- There will be software for Android (and maybe desktops as well!)
+- [VALEDAATOR](https://github.com/martinpaljak/Valedaator) WILL BE BACK
+
 # WARNING-WARNING-WARNING
+
 Leaving the card on a powered NFC reader for overnight can have disastrous consequences. This is how the ATR of the card looks like on the contact interface:
 ```
 [*] [   ] ACS ACR 38U-CCID 01 00
