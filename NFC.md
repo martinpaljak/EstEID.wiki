@@ -27,7 +27,7 @@ Highlights:
   - read data from eID card
 - Java SDK for working with eID cards
   - Android
-    - (NFC cards only) https://mrtn.ee/vids/2019-02-15-valedaator2.mp4
+    - (NFC cards only) https://mrtn.ee/vids/2019-02-21-valedaator2.mp4
   - Desktop:
     - PC/SC (contact and contactless) https://mrtn.ee/vids/2019-01-22-nfcid.mp4
   - ping martin@martinpaljak.net for more information about the SDK
