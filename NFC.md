@@ -8,7 +8,7 @@ Highlights:
   - `id-PACE-Nist-P256 AES-CBC-CMAC-256` "To exchange APDU in Contactless with PKI application in a secure channel. No applicative privileges are granted" on page 12 in "IFD (Interface Device)" section.
   - Incorrect claim on page 14 regarding EF.CardAccess:
     - `PACEDomainParameterInfo: BRAINPOOL_P384_R1 (BrainpoolP384r1)`
-    - actual curve used is P256
+    - actual curve used is secp256r1
 
 ## Real life:
 - ISO 14443-A with random 4 byte UID
